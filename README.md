@@ -9,7 +9,7 @@ that to defense. Knowing how attackers actually operate helps me figure
 out where to hunt for them. In my lab I investigate malware, PCAPs, and
 phishing emails, then compare my findings to the published reports.
 
-### Coming to this repo
+### What I'm working on
 - Malware investigations
 - PCAP investigations from Unit 42 and other public captures
 - Phishing email investigations
