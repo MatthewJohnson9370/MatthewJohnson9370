@@ -10,9 +10,9 @@ out where to hunt for them. In my lab I investigate malware, PCAPs, and
 phishing emails, then compare my findings to the published reports.
 
 ### Coming to this repo
-- 🦠 Malware investigations
-- 🛰 PCAP investigations from Unit 42 and other public captures
-- 🎣 Phishing email investigations
+- Malware investigations
+- PCAP investigations from Unit 42 and other public captures
+- Phishing email investigations
 
 ### Connect
-💼 [LinkedIn](https://www.linkedin.com/in/your-profile)
+[LinkedIn](https://www.linkedin.com/in/your-profile)
