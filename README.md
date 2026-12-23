@@ -17,7 +17,7 @@ I started on the offensive side with CRTO and PJPT, and I'm now focused on defen
 
 An isolated AD + SOC lab in VMware - a domain controller, a Windows endpoint with Sysmon, a Splunk SIEM, and a Kali attacker on a host-only network. I run attacks against it and hunt them from the logs.
 
-- Lab repo &rarr; [security-lab](https://github.com/MatthewJohnson9370/security-lab).
+- Lab repo &rarr; [security-lab](https://github.com/MatthewJohnson9370/security-lab)
 
 ## Connect
 
